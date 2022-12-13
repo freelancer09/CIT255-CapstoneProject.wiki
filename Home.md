@@ -2,7 +2,7 @@ Welcome to the CIT255-CapstoneProject wiki!
 
 ## Home
 ### Using the Home page
-When you land on the home page the only interactable thing you will find is a search bar. Using this will show you if we have a game you are looking for in the database, and if you'll be able to use that game in some of the tools we have available for you on our website. Clicking on the title for the GameList column will sort the page in forward, then revere alphabetical order, and then alternate between on each click.<br>
+When you land on the home page the only interactable thing you will find is a search bar. Using this will show you if we have a game you are looking for in the database, and if you'll be able to use that game in some of the tools we have available for you on our website.
 <br><img src="https://user-images.githubusercontent.com/70858117/207442717-d42b0cb0-e64f-4aaa-a9bc-1eb6aa5fd481.png" width=500>
 
 ### Viewing Game Details

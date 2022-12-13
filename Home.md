@@ -2,7 +2,7 @@ Welcome to the CIT255-CapstoneProject wiki!
 
 ## Home
 ### Using the Home page
-When you land on the home page the only interactable thing you will find is a search bar. Using this will show you if we have a game you are looking for in the database, and if you'll be able to use that game in some of the tools we have available for you on our website.<br>
+When you land on the home page the only interactable thing you will find is a search bar. Using this will show you if we have a game you are looking for in the database, and if you'll be able to use that game in some of the tools we have available for you on our website. Clicking on the title for the GameList column will sort the page in forward, then revere alphabetical order, and then alternate between on each click.<br>
 <br><img src="https://user-images.githubusercontent.com/70858117/207442717-d42b0cb0-e64f-4aaa-a9bc-1eb6aa5fd481.png" width=500>
 
 ### Viewing Game Details
@@ -11,7 +11,7 @@ When you click on any of the games returned to you by the search bar you will be
 
 ## Games
 ### The Games page
-Clicking on the "Games" tab on the navbar will take you to the Games page. This page will show you a list of all the games on the site that are currently associated with a game list. There are many features on this page that affect the condition of the games listed on the home page.
+Clicking on the "Games" tab on the navbar will take you to the Games page. This page will show you a list of all the games on the site that are currently associated with a game list. There are many features on this page that affect the condition of the games listed on the home page. Clicking on the title for the GameList column will sort the page in forward, then revere alphabetical order, and then alternate between on each click.
 <br><img src="https://user-images.githubusercontent.com/70858117/207444550-87aeb6c2-a9fd-4e8f-8d25-0c67c947220f.png" width=500>
 
 ### Editing a Game
